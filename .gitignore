@@ -1,0 +1,15 @@
+# Local Python/runtime files
+runtime_packages/
+runtime_packages2/
+__pycache__/
+*.py[cod]
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+
+# Trained model binaries are generated locally and can exceed GitHub's
+# regular file-size limit. Keep the reports and scripts under version control.
+models/*.joblib
+

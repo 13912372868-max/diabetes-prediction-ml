@@ -1,0 +1,13 @@
+,correlation
+GenHlth,0.2936
+HighBP,0.2631
+BMI,0.2168
+HighChol,0.2003
+Age,0.1774
+HeartDiseaseorAttack,0.1773
+PhysHlth,0.1713
+Income,-0.1639
+Education,-0.1245
+PhysActivity,-0.1181
+Stroke,0.1058
+MentHlth,0.0693

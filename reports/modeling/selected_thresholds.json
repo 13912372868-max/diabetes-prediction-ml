@@ -1,0 +1,14 @@
+{
+  "Logistic Regression": {
+    "threshold": 0.63,
+    "oof_f1_at_threshold": 0.4605659723148321,
+    "oof_recall_at_threshold": 0.6106729851115748,
+    "oof_fpr_at_threshold": 0.16855502184156138
+  },
+  "Random Forest": {
+    "threshold": 0.4699999999999999,
+    "oof_f1_at_threshold": 0.45310017985375395,
+    "oof_recall_at_threshold": 0.6102839763765605,
+    "oof_fpr_at_threshold": 0.17541378737826835
+  }
+}

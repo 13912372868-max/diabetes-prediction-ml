@@ -1,0 +1,10 @@
+{
+  "random_state": 42,
+  "test_size": 0.2,
+  "train_rows": 202944,
+  "test_rows": 50736,
+  "train_positive_rate": 0.13933400346893723,
+  "test_positive_rate": 0.13932907600126143,
+  "cv_folds": 5,
+  "cv_method": "StratifiedKFold(shuffle=True, random_state=42)"
+}

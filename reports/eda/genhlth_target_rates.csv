@@ -1,0 +1,6 @@
+GenHlth,health_label,n,target_rate
+1.0,Excellent,45299,2.52
+2.0,Very good,89084,7.16
+3.0,Good,75646,17.79
+4.0,Fair,31570,31.01
+5.0,Poor,12081,37.89
